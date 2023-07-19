@@ -9,3 +9,5 @@
 * remove(): Borra el primer ítem de la lista cuyo valor concuerde con el que indicamos.
 * reverse(): Le da la vuelta a la lista actual.
 * sort(): Ordena automáticamente los ítems de una lista por su valor de menor a mayor.
+
+![](https://i.pinimg.com/736x/65/d3/33/65d33376a75509a09641ff987fff5770.jpg)
